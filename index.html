@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Probeats - Le son sans limites</title>
+  <meta name="description" content="Découvrez les casques, enceintes Bluetooth et enceintes studio Probeats.">
+  <link rel="icon" href="assets/logo-carre.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="index.html" aria-label="Probeats accueil">
+      <img class="brand-logo" src="assets/logo-long.png" alt="Probeats">
+    </a>
+    <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+    <nav class="nav" aria-label="Navigation principale">
+      <a class="active" href="index.html">Accueil</a>
+      <a href="produit.html">Produits</a>
+      <a href="commande.html">Commande</a>
+      <a href="a-propos.html">À propos</a>
+      <a href="assistance.html">Assistance</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button" type="button" aria-label="Compte">◯</button>
+      <a class="icon-button cart-button" href="commande.html" aria-label="Panier">
+        ◳ <span class="cart-count">0</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">NOUVELLE COLLECTION 2026</p>
+        <h1>ENTENDS CHAQUE <em>DETAIL.</em></h1>
+        <p class="hero-text">Une immersion absolue, une liberté sans fil. Le casque Pulse X1 redéfinit votre façon d’écouter.</p>
+        <div class="hero-actions">
+          <a class="button button-light" href="produit.html">Découvrir Pulse X1</a>
+          <button class="play-button" type="button" aria-label="Lire la présentation"><span>Voir la vidéo</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="product-strip" aria-label="Notre gamme">
+      <article class="product-card">
+        <div class="product-image lime"><img src="assets/casque-clean.png" alt="Casque Pulse X1"></div>
+        <p class="card-index">01</p>
+        <h2>Pulse X1</h2>
+        <p>Casque audio sans fil</p>
+        <a href="produit.html" aria-label="Voir Pulse X1">↗</a>
+      </article>
+      <article class="product-card">
+        <div class="product-image blue"><img src="assets/enceinte-bluetooth-clean.png" alt="Enceinte Wave B1"></div>
+        <p class="card-index">02</p>
+        <h2>Wave B1</h2>
+        <p>Enceinte Bluetooth</p>
+        <a href="produit.html" aria-label="Voir Wave B1">↗</a>
+      </article>
+      <article class="product-card">
+        <div class="product-image coral"><img src="assets/enceinte-studio-clean.png" alt="Enceinte studio Monitor S3"></div>
+        <p class="card-index">03</p>
+        <h2>Monitor S3</h2>
+        <p>Enceinte studio</p>
+        <a href="produit.html" aria-label="Voir Monitor S3">↗</a>
+      </article>
+    </section>
+
+    <section class="reviews">
+      <div class="section-heading">
+        <p class="eyebrow">ILS EN PARLENT MIEUX QUE NOUS</p>
+        <h2>Le son parle pour lui-même.</h2>
+      </div>
+      <div class="review-carousel" aria-live="polite">
+        <article class="review active">
+          <p class="quote">“Une précision incroyable. Les basses sont profondes, propres et parfaitement maîtrisées.”</p>
+          <div><strong>Mathis D.</strong><span>Vérifié — Pulse X1</span></div>
+        </article>
+        <article class="review">
+          <p class="quote">“Enfin un casque qui tient toute la journée sans sacrifier ni le confort ni la qualité.”</p>
+          <div><strong>Audio Review</strong><span>Test produit — 9/10</span></div>
+        </article>
+        <article class="review">
+          <p class="quote">“Le son est large, détaillé et incroyablement naturel. Une vraie claque dès la première écoute.”</p>
+          <div><strong>Camille R.</strong><span>Vérifié — Monitor S3</span></div>
+        </article>
+      </div>
+      <div class="carousel-controls">
+        <button type="button" class="carousel-prev" aria-label="Avis précédent">←</button>
+        <span><b class="review-number">01</b> / 03</span>
+        <button type="button" class="carousel-next" aria-label="Avis suivant">→</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand footer-brand" href="index.html"><img class="brand-logo footer-logo" src="assets/logo-long.png" alt="Probeats"></a>
+    <p>© 2026 Probeats. <span>Le son sans limites.</span></p>
+    <div class="socials"><a href="#" aria-label="Instagram">IG</a><a href="#" aria-label="TikTok">TK</a><a href="#" aria-label="YouTube">YT</a></div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

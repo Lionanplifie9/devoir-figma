@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Votre commande - Probeats</title>
+  <link rel="icon" href="assets/logo-carre.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="index.html"><img class="brand-logo" src="assets/logo-long.png" alt="Probeats"></a>
+    <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav" aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="produit.html">Produits</a><a class="active" href="commande.html">Commande</a><a href="a-propos.html">À propos</a><a href="assistance.html">Assistance</a></nav>
+    <div class="header-actions"><button class="icon-button" type="button" aria-label="Compte">◯</button><a class="icon-button cart-button" href="commande.html" aria-label="Panier">◳ <span class="cart-count">0</span></a></div>
+  </header>
+  <main class="checkout-main">
+    <div class="checkout-heading"><p class="eyebrow">Votre panier</p><h1>Finaliser la commande</h1></div>
+    <section class="checkout">
+      <form class="checkout-form">
+        <fieldset><legend>1. Livraison</legend>
+          <div class="field-row"><label>Prénom<input type="text" name="prenom" autocomplete="given-name"></label><label>Nom<input type="text" name="nom" autocomplete="family-name"></label></div>
+          <label>Adresse<input type="text" name="adresse" autocomplete="street-address"></label>
+          <div class="field-row"><label>Code postal<input type="text" name="postal" autocomplete="postal-code"></label><label>Ville<input type="text" name="ville" autocomplete="address-level2"></label></div>
+        </fieldset>
+        <fieldset><legend>2. Paiement</legend>
+          <label>Numéro de carte<input type="text" inputmode="numeric" placeholder="1234 5678 9012 3456"></label>
+          <div class="field-row"><label>Expiration<input type="text" placeholder="MM/AA"></label><label>Cryptogramme<input type="text" inputmode="numeric" placeholder="123"></label></div>
+        </fieldset>
+        <button class="button button-dark" type="submit">Payer 249 €</button>
+      </form>
+      <aside class="order-summary">
+        <h2>Récapitulatif</h2>
+        <div class="summary-product"><div><img src="assets/casque-clean.png" alt="Pulse X1"></div><p><strong>Pulse X1</strong><span>Noir — Quantité 1</span></p><strong>249 €</strong></div>
+        <dl><div><dt>Sous-total</dt><dd>249 €</dd></div><div><dt>Livraison</dt><dd>Offerte</dd></div><div class="total"><dt>Total</dt><dd>249 €</dd></div></dl>
+      </aside>
+    </section>
+  </main>
+  <footer class="footer"><a class="brand footer-brand" href="index.html"><img class="brand-logo footer-logo" src="assets/logo-long.png" alt="Probeats"></a><p>© 2026 Probeats. <span>Le son sans limites.</span></p><div class="socials"><a href="#" aria-label="Instagram">IG</a><a href="#" aria-label="TikTok">TK</a><a href="#" aria-label="YouTube">YT</a></div></footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
